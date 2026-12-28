@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      line-height: 1.6;
+    }
+
+    /* Header Banner */
+    .hero-banner {
+      position: relative;
+      width: 100%;
+      padding: 60px 20px;
+      text-align: center;
+      color: #ffffff;
+      background: linear-gradient(rgba(11, 56, 122, 0.85), rgba(11, 56, 122, 0.85)),
+                  url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    }
+
+    .hero-banner h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+
+    .hero-banner p {
+      font-size: 1.1rem;
+      font-weight: 400;
+      opacity: 0.95;
+    }
+
+    /* Main Content */
+    .contact-section {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 50px 24px 70px;
+    }
+
+    .contact-section h2 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: #0b3d82;
+      margin-bottom: 20px;
+    }
+
+    .contact-intro {
+      font-size: 1.05rem;
+      color: #3d4450;
+      margin-bottom: 34px;
+      line-height: 1.7;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .contact-icon {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      margin-top: 3px;
+      fill: #0d6efd;
+    }
+
+    .contact-details h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #222222;
+      margin-bottom: 6px;
+    }
+
+    .contact-details p,
+    .contact-details a {
+      font-size: 1.02rem;
+      color: #3d4450;
+      text-decoration: none;
+      line-height: 1.65;
+    }
+
+    .contact-details a:hover {
+      color: #0d6efd;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 480px) {
+      .hero-banner {
+        padding: 48px 16px;
+      }
+
+      .hero-banner h1 {
+        font-size: 2rem;
+      }
+
+      .contact-section {
+        padding: 40px 20px 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Banner -->
+  <header class="hero-banner">
+    <h1>Contact Us</h1>
+    <p>We are here to help you grow</p>
+  </header>
+
+  <!-- Contact Information -->
+  <main class="contact-section">
+    <h2>Get In Touch</h2>
+
+    <p class="contact-intro">
+      If you would like to learn more about our services, please feel free to contact us anytime.
+    </p>
+
+    <div class="contact-list">
+      <!-- Address -->
+      <div class="contact-item">
+        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+        </svg>
+        <div class="contact-details">
+          <h3>Address:</h3>
+          <p>
+            93, SECTOR 44, PF OFFICE,<br>
+            GURGOAN,<br>
+            Gurgaon Sector 45, Sector -45,<br>
+            Gurgaon-122003, Haryana, India
+          </p>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="contact-item">
+        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+        </svg>
+        <div class="contact-details">
+          <h3>Email:</h3>
+          <p>
+            <a href="mailto:support@geekesconsultancy.com">support@geekesconsultancy.com</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Phone -->
+      <div class="contact-item">
+        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.02l-2.2 2.19z"/>
+        </svg>
+        <div class="contact-details">
+          <h3>Phone:</h3>
+          <p>
+            <a href="tel:+917667142217">+91 7667142217</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
