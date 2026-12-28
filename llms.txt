@@ -3,6 +3,7 @@
 > AvoraLoan - Personal Loan Information Website. Explore personal loan options from ₹1,000 to ₹70,000, understand repayment terms, review costs, and make informed financial decisions.
 
 ## Website Information
+https://loancustomercare.github.io/Avora-Loan-App/
 
 Website Name: AvoraLoan
 Website Category: Personal Loan Information
@@ -18,7 +19,7 @@ Contact Options: Call & WhatsApp
 - /about.html - About AvoraLoan
 - /sitemap.html - HTML Sitemap
 - /sitemap.xml - XML Sitemap
-- /llms.html - AI Information Page
+- /llms.txt - AI Information Page
 
 ## SEO Keywords
 
